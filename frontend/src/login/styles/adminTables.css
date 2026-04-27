@@ -1,0 +1,67 @@
+.admin-table-page {
+  min-height: 100vh;
+  background: #050505;
+  color: white;
+  padding: 50px 25px;
+}
+
+.admin-table-header {
+  max-width: 1200px;
+  margin: 0 auto 35px;
+}
+
+.admin-table-header a {
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.admin-table-header h1 {
+  font-size: 44px;
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 18px 0 8px;
+}
+
+.admin-table-header p {
+  color: #aaa;
+}
+
+.admin-table-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  background: #111;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  border-radius: 22px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+th,
+td {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  color: #d4af37;
+  background: #0b0b0b;
+}
+
+td {
+  color: #ddd;
+}
+
+.status-badge {
+  background: rgba(212, 175, 55, 0.14);
+  color: #d4af37;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}

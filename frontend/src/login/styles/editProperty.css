@@ -1,0 +1,95 @@
+.edit-property-page {
+  min-height: 100vh;
+  background: #050505;
+  color: white;
+  padding: 50px 20px;
+}
+
+.edit-property-form {
+  max-width: 1000px;
+  margin: auto;
+  background: #111;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 26px;
+  padding: 32px;
+}
+
+.edit-property-form h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #d4af37;
+  font-size: 40px;
+  margin-bottom: 28px;
+}
+
+.back-link {
+  color: #d4af37;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.edit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.edit-property-form input,
+.edit-property-form select,
+.edit-property-form textarea {
+  width: 100%;
+  background: #1b1b1b;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px;
+  padding: 15px;
+  outline: none;
+}
+
+.edit-property-form textarea {
+  margin-top: 18px;
+  min-height: 150px;
+  resize: vertical;
+}
+
+.edit-checks {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+
+.edit-checks label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.edit-checks input {
+  width: auto;
+}
+
+.edit-property-form button {
+  background: linear-gradient(135deg, #c79b22, #f1d66b);
+  color: black;
+  border: none;
+  border-radius: 14px;
+  padding: 15px 28px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.edit-loading {
+  min-height: 100vh;
+  background: #050505;
+  color: #d4af37;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 700px) {
+  .edit-grid {
+    grid-template-columns: 1fr;
+  }
+}

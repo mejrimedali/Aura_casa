@@ -1,0 +1,131 @@
+/* PAGE BACKGROUND */
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #000000, #0d0d0d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+/* CARD */
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: #111;
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.08);
+  color: white;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* TITLE */
+.auth-card h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-family: "Playfair Display", serif;
+}
+
+.auth-tag {
+  color: #d4af37;
+  letter-spacing: 3px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.auth-text {
+  color: #aaa;
+  margin-bottom: 25px;
+}
+
+/* ERROR */
+.auth-error {
+  background: rgba(255, 0, 0, 0.1);
+  color: #ff4d4d;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* FORM */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.auth-form label {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background: #1b1b1b;
+  color: white;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.auth-form input:focus {
+  outline: none;
+  border-color: #d4af37;
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.3);
+}
+
+/* BUTTON */
+.auth-form button {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #d4af37, #f1c40f);
+  color: black;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+}
+
+/* BOTTOM TEXT */
+.auth-bottom {
+  margin-top: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+.auth-bottom a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-bottom a:hover {
+  text-decoration: underline;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
